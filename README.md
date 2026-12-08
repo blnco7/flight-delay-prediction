@@ -60,15 +60,17 @@ flight-delay-prediction/
 ├── .gitignore
 ├── requirements.txt
 └── README.md
-
+```
 ## How to Reproduce
-Clone the repository and install dependencies:
-1. ```bash
+
+1. Clone the repository and install dependencies:
+```bash
 pip install -r requirements.txt
-2. Download the Flight Delay Dataset — 2024 from Kaggle and place flight_data_2024.csv (and optionally flight_data_2024_sample.csv) inside a data/ folder in the project root.
-3. Run notebooks/01_eda_and_sql.ipynb to clean the raw dataset, execute DuckDB SQL queries, generate charts, and export data/flights_featured.csv.
-4. Run notebooks/02_feature_engineering_and_modeling.ipynb to train the models and reproduce the evaluation metrics.
+```
+2. Download the Flight Delay Dataset — 2024 from Kaggle and place `flight_data_2024.csv` (and optionally `flight_data_2024_sample.csv`) inside a data/ folder in the project root.
+3. Run `notebooks/01_eda_and_sql.ipynb` to clean the raw dataset, execute DuckDB SQL queries, generate charts, and export `data/flights_featured.csv`.
+4. Run `notebooks/02_feature_engineering_and_modeling.ipynb` to train the models and reproduce the evaluation metrics.
 ---
 
-[!NOTE]
-Development & Tooling: This project was developed with AI-assisted coding and architectural guidance (used for structuring the leak-free ML workflow, DuckDB SQL queries, and documentation), with all data exploration, pipeline execution, validation, and result verification performed locally.
+> [!NOTE]
+> Development & Tooling: This project was developed with AI-assisted coding and architectural guidance (used for structuring the leak-free ML workflow, DuckDB SQL queries, and documentation), with all data exploration, pipeline execution, validation, and result verification performed locally.
